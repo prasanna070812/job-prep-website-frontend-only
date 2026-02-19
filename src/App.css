@@ -1,0 +1,40 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  flex: 1;
+  padding-top: 80px;
+  /* Space for fixed navbar */
+}
+
+.footer {
+  padding: 2rem 0;
+  text-align: center;
+  margin-top: 4rem;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+  color: var(--text-secondary);
+}
+
+section {
+  padding: 4rem 0;
+}
+
+[data-section-title] {
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+[data-section-title] h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+[data-section-title] p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+}
